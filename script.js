@@ -1,7 +1,7 @@
 (() => {
   "use strict";
 
-  const API_BASE = "http://127.0.0.1:2200";
+  const API_BASE = "https://mansik-santulan-score-hrfy.onrender.com";
   const PREDICT_ENDPOINT = `${API_BASE}/predict`;
   const GAUGE_CIRCUMFERENCE = 314; // matches the semicircle path length in index.html
 
